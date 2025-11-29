@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --color-background: #0B0C10;
+  --color-surface: #1F2833;
+  --color-primary: #66FCF1;
+  --color-secondary: #45A29E;
+  --color-danger: #F05454;
+  --color-success: #2ECC71;
+  --color-warning: #F39C12;
+
+  --font-sans: Inter, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --animate-pulse-fast: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  @apply bg-background text-white font-sans overflow-hidden;
+}
+
+/* Custom Scrollbar for the Terminal */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-surface border-secondary/30 rounded border;
+}
